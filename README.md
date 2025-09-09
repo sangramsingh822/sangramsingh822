@@ -1,6 +1,6 @@
 <!-- Profile photo -->
 <p align="center">
-  <img src="![image1](image1)" alt="Sangram Singh" width="200" />
+  <img src="https://avatars.githubusercontent.com/u/100072365" alt="Sangram Singh" width="200" />
 </p>
 
 <h1 align="center">Hi, I'm Sangram Singh 👋</h1>
@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-Frontend Developer with 2.5 years of experience building responsive web and mobile applications using React Native, React.js, and Next.js. I’m passionate about crafting user-friendly interfaces, optimizing performance, and collaborating to deliver high-quality solutions. Leveraging modern tech to develop scalable, efficient apps is what drives me!
+Frontend Developer with 2.5 years of experience building responsive web and mobile applications using React Native, React.js, and Next.js. I'm passionate about crafting user-friendly interfaces, optimizing performance, and collaborating to deliver high-quality solutions. Leveraging modern tech to develop scalable, efficient apps is what drives me!
 
 ---
 
